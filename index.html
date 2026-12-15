@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="assets/logo_small.png">
+    <title>SwiftHUD - برنامجك الأسرع للكمبيوتر والألعاب</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg: #0d1117;
+            --card-bg: #161b22;
+            --text: #c9d1d9;
+            --primary: #22d3ee;
+            --secondary: #8b5cf6;
+            --green: #238636;
+        }
+        body {
+            background-color: var(--bg);
+            color: var(--text);
+            font-family: 'Cairo', sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(180deg, rgba(139,92,246,0.18) 0%, rgba(13,17,23,1) 100%);
+        }
+        h1 { font-size: 3.4rem; margin: 10px 0; background: linear-gradient(90deg,#22d3ee,#8b5cf6,#f472b6); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .subtitle { font-size: 1.2rem; color: var(--primary); margin-bottom: 40px; }
+        .btn {
+            display: inline-block;
+            background-color: var(--green);
+            color: #fff;
+            padding: 15px 40px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.2rem;
+            transition: transform 0.2s, background-color 0.2s;
+            box-shadow: 0 4px 15px rgba(35, 134, 54, 0.4);
+        }
+        .btn:hover {
+            background-color: #2ea043;
+            transform: translateY(-3px);
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .feature-card {
+            background-color: var(--card-bg);
+            padding: 25px;
+            border-radius: 12px;
+            border: 1px solid #30363d;
+            transition: border-color 0.3s;
+        }
+        .feature-card:hover { border-color: var(--primary); }
+        .feature-card h3 { color: #fff; margin-top: 0; }
+        footer { text-align: center; padding: 40px; margin-top: 60px; border-top: 1px solid #30363d; }
+        footer a { color: var(--primary); text-decoration: none; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="assets/logo_small.png" alt="SwiftHUD logo" width="110" height="110" style="border-radius:24px">
+        <h1>SwiftHUD</h1>
+        <div class="subtitle">برنامجك السريع لإحصائيات الكمبيوتر، تنظيف النظام، ونقل الألعاب</div>
+        
+        <!-- رابط التحميل الجديد المرتبط بالحساب الجديد -->
+        <a href="https://github.com/solsticedevcontact-hub/SwiftHUD/releases/latest/download/SwiftHUD.exe" class="btn">تحميل البرنامج الآن (Windows)</a>
+        <p style="font-size: 0.9rem; color: #8b949e; margin-top: 15px;">النسخة مفتوحة المصدر | مجاني بالكامل | الإصدار 1.3.0</p>
+        <img src="assets/banner.png" alt="SwiftHUD preview" style="max-width:min(760px,92%);border-radius:16px;margin-top:30px;border:1px solid #30363d">
+    </header>
+
+    <div class="container">
+        <h2 style="text-align: center; color: #fff;">ليه تستخدم SwiftHUD؟</h2>
+        
+        <div class="features">
+            <div class="feature-card">
+                <h3>💚 درجة صحة الجهاز</h3>
+                <p>رقم واحد من 100 يلخّص حالة المعالج والرام والدرايف والحرارة، مع نصيحة بالعربي وزرار "حسّن الآن".</p>
+            </div>
+            <div class="feature-card">
+                <h3>💽 محلل المساحة</h3>
+                <p>اعرف أي مجلد واكل مساحة الدرايف بشريط ملوّن لكل مجلد، وافتحه بضغطة. مفيش حاجة بتتمسح.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🔔 تنبيهات وأدوات جديدة</h3>
+                <p>تنبيه عند ارتفاع الحرارة أو الرام، مؤقت إغلاق، تقرير البطارية، ومعرفة الـ IP العام.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎨 ألوان وتشغيل مع الويندوز</h3>
+                <p>6 ألوان للواجهة، مظهر داكن أو فاتح، وخيار تشغيل SwiftHUD مع بداية الويندوز.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🖥️ نافذة عائمة ذكية (HUD)</h3>
+                <p>اعرف استهلاك المعالج، كرت الشاشة، الحرارة، والطقس، وتتحكم في الميديا (Spotify) من شاشة صغيرة وانت بتلعب.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🚀 نقل الألعاب بضغطة زر</h3>
+                <p>خلصت مساحة الـ C؟ انقل ألعابك وبرامجك لدرايف تاني من غير ما تعيد تحميلها بفضل تقنية Directory Junctions.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🧹 تنظيف عميق وآمن</h3>
+                <p>تخلص من الملفات المؤقتة، كاش المتصفحات، وسلة المحذوفات، مع تحسين استهلاك الرام بدون إعلانات مزعجة.</p>
+            </div>
+            <div class="feature-card">
+                <h3>📊 لوحة تحكم مباشرة</h3>
+                <p>رسم بياني لحظي للمعالج والرام وكرت الشاشة، مع سرعة الشبكة والحرارة ومدة التشغيل.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🎮 وضع الألعاب</h3>
+                <p>بضغطة واحدة: خطة طاقة عالية الأداء + تحسين الرام، وترجع للوضع القديم لما توقفه.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🧩 إدارة العمليات والبدء</h3>
+                <p>اعرف أكتر البرامج استهلاكًا للرام وأنهِها، وتحكم في برامج بدء التشغيل بإمكانية التراجع.</p>
+            </div>
+            <div class="feature-card">
+                <h3>🌍 عربي / English</h3>
+                <p>واجهة بلغتين، مظهر داكن أو فاتح، واختيار أي مدينة للطقس، واختصار كيبورد للنافذة العائمة.</p>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <h2 style="color: #fff;">صنع بواسطة Solstice Developer</h2>
+            <p>تابع القناة عشان تشوف الشروحات والتحديثات الجديدة</p>
+            <!-- لينك قناتك اللي إنت حاططه -->
+            <a href="https://youtube.com/@dev.solstice?si=NQjIqcK_vL9hXjOZ" class="btn" style="background-color: var(--secondary); box-shadow: 0 4px 15px rgba(137, 87, 229, 0.4);">زيارة القناة</a>
+        </div>
+    </div>
+
+    <footer>
+        <p>SwiftHUD &copy; 2026 | مفتوح المصدر تحت رخصة MIT</p>
+        <!-- رابط المستودع الجديد -->
+        <p><a href="https://github.com/solsticedevcontact-hub/SwiftHUD">زيارة مستودع GitHub</a></p>
+    </footer>
+
+</body>
+</html>
